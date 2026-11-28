@@ -1,38 +1,7 @@
-# 🔬 Reverse Engineering Workshop
+# Reverse Engineering Workshop
 ## Static Analysis & Dynamic Analysis
 ### Ghidra · GDB · ELF · Assembly · Memory · Binary Patching
 
----
-
-## 📌 About the Workshop
-
-Ce workshop a pour objectif d'introduire les participants au **Reverse Engineering**, en leur apprenant à analyser et comprendre le fonctionnement interne d'un programme compilé, même lorsqu'ils ne disposent pas de son code source.
-
-La formation est organisée autour de deux approches complémentaires :
-
-- **Static Analysis :** étudier un binaire sans l'exécuter, en analysant ses instructions, ses fonctions, ses données et sa structure.
-- **Dynamic Analysis :** observer un programme pendant son exécution, suivre ses instructions, examiner ses registres et sa mémoire, et comprendre son comportement réel.
-
-Les participants utiliseront principalement **Ghidra** pour l'analyse statique et **GDB** pour l'analyse dynamique.
-
-### 🎯 Learning Objectives
-
-À la fin du workshop, les participants devraient être capables de :
-
-- Identifier et analyser un fichier exécutable.
-- Comprendre le fonctionnement général d'un programme compilé.
-- Comprendre la structure d'un binaire ELF.
-- Identifier les protections d'un programme.
-- Analyser des binaires stripped et non-stripped.
-- Lire et interpréter des instructions assembleur.
-- Identifier des fonctions, variables et structures de données.
-- Comprendre les conventions d'appel et les registres.
-- Utiliser Ghidra pour reconstruire la logique d'un programme.
-- Utiliser GDB pour suivre son exécution.
-- Comprendre la mémoire virtuelle, la Stack et le Heap.
-- Effectuer un patch sur un binaire et vérifier son comportement.
-
----
 
 # 0. Introduction to Reverse Engineering
 
